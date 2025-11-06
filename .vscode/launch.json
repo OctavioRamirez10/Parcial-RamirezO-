@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ParcialramirezoApplication<parcialramirezo>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.parcial.ramirez.parcialramirezo.ParcialramirezoApplication",
+            "projectName": "parcialramirezo",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
